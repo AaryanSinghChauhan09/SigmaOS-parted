@@ -1,6 +1,6 @@
 //! SigmaParted - Partitioning Tool
 //!
-//! Inspired by parted/gdisk, this module provides comprehensive disk partitioning
+//! SigmaOS-native component
 //! including partition table management, partition creation/deletion, and
 //! partition type management.
 
