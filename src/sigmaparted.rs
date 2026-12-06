@@ -4,7 +4,6 @@
 //! including partition table management, partition creation/deletion, and
 //! partition type management.
 
-
 extern crate alloc;
 use alloc::collections::BTreeMap;
 use alloc::string::String;
