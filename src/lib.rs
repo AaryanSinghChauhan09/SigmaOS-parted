@@ -12,6 +12,9 @@ pub mod sigmaparted;
 /// MBR partition table image I/O.
 pub mod mbr;
 
+/// GPT partition table image I/O.
+pub mod gpt;
+
 use std::collections::BTreeMap;
 use std::fmt;
 
