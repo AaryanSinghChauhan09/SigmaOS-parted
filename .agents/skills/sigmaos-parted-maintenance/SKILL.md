@@ -1,6 +1,6 @@
 ---
 name: sigmaos-parted-maintenance
-description: Maintain SigmaOS-parted (system): No GitHub description is set; component scope remains unclassified.
+description: "Maintain SigmaOS-parted (system): No GitHub description is set; component scope remains unclassified."
 ---
 
 # SigmaOS-parted Maintenance & Parity Skill
