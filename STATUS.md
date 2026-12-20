@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** No GitHub description is set; component scope remains unclassified.
+- **Description:** Partition manager: disks, tables, partitions, flags.
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-parted` · Version `0.1.0` · Kind `partition_tool` · Category `Storage`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** Yes
