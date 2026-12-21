@@ -7,7 +7,7 @@ description = "Partition manager: disks, tables, partitions, flags"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-parted"]
 depends_on = []
 
 [maturity]
