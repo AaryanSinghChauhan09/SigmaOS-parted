@@ -11,7 +11,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** Rust crate — 5 source file(s), ~2044 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 2
-- **Last commit:** docs: replace placeholder descriptions with real component descriptions (2026-12-20)
+- **Last commit:** docs: regenerate README with status/consolidation info (2026-12-21)
 - **Working tree:** clean
 
 ## Connection status
