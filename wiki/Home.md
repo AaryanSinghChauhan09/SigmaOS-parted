@@ -1,10 +1,10 @@
 # SigmaOS-parted
 
-No GitHub description is set; component scope remains unclassified
+Partition manager: disks, tables, partitions, flags
 
 ## Overview
 
-`SigmaOS-parted` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-parted` — Partition manager: disks, tables, partitions, flags. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 

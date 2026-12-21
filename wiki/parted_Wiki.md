@@ -1,6 +1,6 @@
 # SigmaOS-parted Component Wiki
 
-No GitHub description is set; component scope remains unclassified
+Partition manager: disks, tables, partitions, flags
 
 ## Component contract
 
