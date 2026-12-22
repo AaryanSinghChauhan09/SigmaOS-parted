@@ -4,7 +4,7 @@ Partition manager: disks, tables, partitions, flags
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-parted`
 - **Maturity:** Implemented
 - **Language:** rust
 
