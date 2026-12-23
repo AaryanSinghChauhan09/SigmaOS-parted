@@ -20,7 +20,7 @@ Use this skill whenever modifying `SigmaOS-parted` code, tests, manifests, or do
 | **Language** | rust |
 | **License** | GPL-3.0-or-later |
 | **Tier** | Tier 2 |
-| **Provides** | "sigmaparted" |
+| **Provides** | "sigmaos-parted" |
 | **Depends on** | None declared |
 
 ## 2. Current Status
