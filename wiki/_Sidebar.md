@@ -1,6 +1,7 @@
 ## SigmaOS-parted
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-parted — Development Plan
 - [parted_Wiki](parted_Wiki.md) — SigmaOS-parted Component Wiki
 
 ## Fleet
