@@ -1,0 +1,1 @@
+**SigmaOS-parted** · [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-parted) · [Issues](https://github.com/AaryanSinghChauhan09/SigmaOS-parted/issues) · [SigmaOS Wiki](https://github.com/AaryanSinghChauhan09/SigmaOS/wiki)
