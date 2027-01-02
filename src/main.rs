@@ -1,3 +1,5 @@
+#![forbid(unsafe_code)]
+
 //! SigmaOS-parted — partition table tool for disk image files.
 //!
 //! Commands:
